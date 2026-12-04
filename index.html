@@ -121,8 +121,8 @@
 const SHEET_URL = 'https://script.google.com/macros/s/AKfycbxR3wpKSDV0YrvkbT54eLc4cydBeyfQBRvztFMxSuDTSn1rWbUq_jA1QDs7SxT7ImnWFA/exec';
 
 // ② Update issue info each week
-const ISSUE_LABEL = 'Newsletter · Issue #20';
-const ISSUE_DATE  = 'Week of November 30, 2026';
+const ISSUE_LABEL = 'Newsletter · Issue #21';
+const ISSUE_DATE  = 'Week of December 7, 2026';
 
 // ②b Which month this quiz counts toward on the leaderboard.
 //     Format: 'YYYY-MM'. Set this once per issue — it does NOT change
@@ -137,41 +137,41 @@ const QUESTIONS = [
   {
     category: "industry",
     categoryLabel: "F&O",
-    text: "A covenant breach that triggers an 'event of default' under a credit agreement most directly allows the lender to:",
-    options: ["Require the borrower to replace its auditor and entire board of directors", "Automatically convert its debt into a majority equity stake in the borrower company", "Accelerate the debt and pursue remedies, subject to any forbearance or standstill", "Force the borrower into an involuntary Chapter 11 filing right away"],
-    answer: 2,
+    text: "Which metric is most commonly used to assess a company's ability to service its debt?",
+    options: ["Gross margin percentage of revenue", "Total Debt / EBITDA (leverage ratio)", "Current ratio of assets to liabilities", "Price-to-Earnings (P/E) ratio on equity"],
+    answer: 1,
     explanation: "N/A"
   },
   {
     category: "industry",
     categoryLabel: "F&O",
-    text: "In QoE analysis, 'channel stuffing' is a red flag because it:",
-    options: ["Inflates reported revenue by pushing excess inventory to distributors at period-end", "Reflects genuine, sustainable demand growth from end customers across periods", "Is a standard, GAAP-compliant revenue recognition practice used by distributors and retailers", "Permanently improves days sales outstanding and cash conversion metrics"],
+    text: "Which ratios are most relevant when assessing a portco's short-term liquidity in a turnaround?",
+    options: ["Return on invested capital (ROIC) and ROE", "Current ratio and quick (acid-test) ratio", "Debt-to-equity ratio and interest coverage", "Price-to-book ratio and price-to-sales ratio"],
+    answer: 1,
+    explanation: "N/A"
+  },
+  {
+    category: "news",
+    categoryLabel: "DI",
+    text: "Data Security: Role-based access control (RBAC) means:",
+    options: ["Data permissions are granted based on a user's job role, not individually", "All users are given administrator access by default on new accounts", "Access is restricted based only on a user's physical office or building location", "Access permissions are randomly reassigned to users every single month"],
     answer: 0,
     explanation: "N/A"
   },
   {
     category: "news",
     categoryLabel: "DI",
-    text: "An 'incremental load' refers to:",
-    options: ["Loading data in strict alphabetical order by table name", "Deleting source records after they have been loaded", "Loading only new or changed records since the last load", "Reloading the entire dataset from scratch on every single run"],
-    answer: 2,
-    explanation: "N/A"
-  },
-  {
-    category: "news",
-    categoryLabel: "DI",
-    text: "'Data completeness' measures:",
-    options: ["How many employees currently have permission to access the data", "The extent to which required data is present and not missing", "How recently the data was last updated in the source system", "Whether all values conform to the specified format or data type"],
-    answer: 1,
+    text: "Databases: 'Referential integrity' ensures that:",
+    options: ["Two related tables always contain exactly the same number of total rows", "Query results are always returned in sorted order by the primary key value alone", "All columns within a single table are required to share one data type", "Foreign key values always match an existing primary key in the parent table"],
+    answer: 3,
     explanation: "N/A"
   },
   {
     category: "general",
     categoryLabel: "MERU Knowledge",
-    text: "Who was almost detained in a Bolivian airport jail because their brother forgot a dental tool in his carry-on?",
-    options: ["Hunter Jackson", "Daniel Conom", "Jeremy Hardy", "Tanner MacDiarmid"],
-    answer: 0,
+    text: "Which colleague grew up a 'Navy brat,' living in 5 states (Virginia, Kansas, Rhode Island, Washington & Utah) by the end of 4th grade?",
+    options: ["Julia Grama", "Hunter Jackson", "Ally Will", "Ryan Shanken"],
+    answer: 2,
     explanation: "N/A"
   }
 ];
